@@ -11,7 +11,7 @@
 	<groupId>com.example.daon</groupId>
 	<artifactId>daon</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Daon_ERP</name>
+	<name>daon</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
@@ -68,19 +68,7 @@
 			<scope>test</scope>
 		</dependency>
 		
-			<!-- JSP -->
-    	<dependency>
-		    <groupId>org.apache.tomcat.embed</groupId>
-		    <artifactId>tomcat-embed-jasper</artifactId>            
-		</dependency>  
-		
-		<!-- Servlet API -->
-		<dependency>
-			<groupId>jakarta.servlet</groupId>
-			<artifactId>jakarta.servlet-api</artifactId>
-			<version>6.0.0</version>
-			<scope>provided</scope>
-		</dependency>
+	
 		
 		<!-- JSTL API -->
 		<dependency>
@@ -94,9 +82,6 @@
 			<artifactId>jakarta.servlet.jsp.jstl</artifactId>
 			<version>3.0.1</version>
 		 </dependency>  
-		
-		
-		
 		
 		
 	</dependencies>
